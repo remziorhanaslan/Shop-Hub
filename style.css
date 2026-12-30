@@ -1,9 +1,35 @@
 body {
 margin: 20px;
-background-color: #1b2430;
+background-color: #264a43;
 color: white;
 font-family: Arial, sans-serif;
 }
+
+nav a {
+color: lightgreen;
+text-decoration: none;
+margin-right: 20px;
+}
+
+nav a:hover {
+    color: #ffd9a0;
+}
+
+header {
+    padding-bottom:20px;
+    border-bottom: 1px solid #4f7a70;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+footer {
+    margin-top: 60px;
+    text-align: center;
+    color: lightgray;
+}
+
 
 
 
