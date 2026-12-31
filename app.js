@@ -10,54 +10,43 @@ function showCart() {
 }
 showCart();
 
-const products = [
-    {
-        title: "iPhone 13 Pro",
-        price: 1099.99,
-        description: "Güçlü kamerası ve parlak ekranı olan şık bir telefon."
-    },
-    {
-        title: "Samsung Galaxy S10",
-        price: 699.99,
-        description: "Geniş ekranlı, hafif ve hızlı bir telefon."
-    },
-    {
-        title: "Oppo A57",
-        price: 249.99,
-        description: "Günlük kullanım için uygun fiyatlı bir telefon."
-    },
-    {
-        title: "Realme C35",
-        price: 149.99,
-        description: "Bütçe dostu, pili uzun giden bir telefon."
-    }
-
-];
+let products = [];
 
 const productList = document.querySelector("#product-list");
 
 function showProduct(product) {
-const card = document.createElement("div");
-card.className = "card";
+    const card = document.createElement("div");
+    card.className = "card";
 
-const title = document.createElement("h3");
-title.textContent = product.title;
+    const image = document.createElement("img");
+    image.src = product.thumbnail;
+    image.alt = product.title;
 
-const price = document.createElement("p");
-price.className = "price";
-price.textContent = "$" + product.price;
+    const title = document.createElement("h3");
+    title.textContent = product.title;
 
-const description = document.createElement("p");
-description.textContent = product.description;
+    const price = document.createElement("p");
+    price.className = "price";
+    price.textContent = "$" + product.price;
 
-card.append(title, price, description);
-productList.append(card);
+    const description = document.createElement("p");
+    description.textContent = "Marka: " + product.brand + ". Stok: " + product.stock + " adet.";
+   const button = document.createElement ("button");
+   button.textContent = "View Details";
+    card.append(image, title, price, description, button);
+    productList.append(card);
 
 }
 
 
-products.forEach(showProduct);
 
+async function getProducts() {
+    const response = await fetch("https://dummyjson.com/products/category/smartphones");
+    const data = await response.json();
+    products = data.products;
+    products.forEach(showProduct);
+}
 
+getProducts();
 
 

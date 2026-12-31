@@ -48,8 +48,21 @@ footer {
     color: #ffd9a0;
 }
 
+.card img {
+    width: 100%;
+}
 
+button {
+padding: 10px 20px;
+background-color: lightgreen;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
 
+button:hover {
+background-color: #ffd9a0;
+}
 
 
 
