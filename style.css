@@ -53,18 +53,21 @@ footer {
 }
 
 button {
-padding: 10px 20px;
-background-color: lightgreen;
-border: none;
-border-radius: 5px;
-cursor: pointer;
+    padding: 10px 20px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 button:hover {
-background-color: #ffd9a0;
+    background-color: #ffd9a0;
 }
 
-
-
-
-
+#search {
+    padding: 10px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+}

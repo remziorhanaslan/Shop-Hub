@@ -31,8 +31,8 @@ function showProduct(product) {
 
     const description = document.createElement("p");
     description.textContent = "Marka: " + product.brand + ". Stok: " + product.stock + " adet.";
-   const button = document.createElement ("button");
-   button.textContent = "View Details";
+    const button = document.createElement("button");
+    button.textContent = "View Details";
     card.append(image, title, price, description, button);
     productList.append(card);
 
@@ -48,5 +48,61 @@ async function getProducts() {
 }
 
 getProducts();
+
+const searchInput = document.querySelector("#search");
+
+function searchProducts() {
+    const word = searchInput.value.toLowerCase();
+    const found = products.filter(function (product) {
+        return product.title.toLowerCase().includes(word);
+    });
+
+    productList.innerHTML = "";
+    found.forEach(showProduct);
+
+    if (found.length === 0) {
+        productList.textContent = "Ürün bulunamadı.";
+    }
+}
+
+searchInput.addEventListener("input", searchProducts);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
