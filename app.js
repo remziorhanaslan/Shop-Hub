@@ -34,5 +34,30 @@ const products = [
 
 ];
 
-console.log(products.length);
-console.log(products[0].title);
+const productList = document.querySelector("#product-list");
+
+function showProduct(product) {
+const card = document.createElement("div");
+card.className = "card";
+
+const title = document.createElement("h3");
+title.textContent = product.title;
+
+const price = document.createElement("p");
+price.className = "price";
+price.textContent = "$" + product.price;
+
+const description = document.createElement("p");
+description.textContent = product.description;
+
+card.append(title, price, description);
+productList.append(card);
+
+}
+
+
+products.forEach(showProduct);
+
+
+
+

@@ -1,14 +1,14 @@
 body {
-margin: 20px;
-background-color: #264a43;
-color: white;
-font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #264a43;
+    color: white;
+    font-family: Arial, sans-serif;
 }
 
 nav a {
-color: lightgreen;
-text-decoration: none;
-margin-right: 20px;
+    color: lightgreen;
+    text-decoration: none;
+    margin-right: 20px;
 }
 
 nav a:hover {
@@ -16,7 +16,7 @@ nav a:hover {
 }
 
 header {
-    padding-bottom:20px;
+    padding-bottom: 20px;
     border-bottom: 1px solid #4f7a70;
 }
 
@@ -29,6 +29,28 @@ footer {
     text-align: center;
     color: lightgray;
 }
+
+#product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.card {
+    width: 220px;
+    padding: 20px;
+    background-color: #1f3d37;
+    border-radius: 10px;
+}
+
+.price {
+    color: #ffd9a0;
+}
+
+
+
+
 
 
 
